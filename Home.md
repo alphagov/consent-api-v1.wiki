@@ -20,7 +20,7 @@ In this rather stretched analogy, the shops are websites on different domains, a
 4. The AAA ask Krusty Kreme to give Alice a name badge with a fake name _Bob_, then records that _Bob_ is allergic to sprinkles.
 5. Alice leaves and goes to Only Flans. They see her name badge and call the AAA and ask "What is _Bob_ allergic to?".
 6. The AAA say "_Bob_ is allergic to sprinkles".
-7. Shop B staff hide all the donuts with sprinkles.
+7. The Only Flans staff hide all the flans with sprinkles.
 8. Alice continues shopping, and never has to talk to another person about allergies.
 
 In this scenario the AAA is the Single Consent service, and the name badge is a randomly-generated unique ID.
